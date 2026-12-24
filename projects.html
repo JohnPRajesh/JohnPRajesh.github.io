@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="All projects built by John Rajesh.">
+  <meta name="theme-color" content="#fbf8f3">
+  <title>Projects | John Rajesh</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="projects.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="page-glow" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="John Rajesh home"><span class="brand-mark">JP</span><span>johnprajesh<span class="brand-dot">.</span></span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="index.html#about">About</a>
+      <a href="index.html#skills">Skills</a>
+      <a href="projects.html" class="nav-active">Projects</a>
+      <a href="index.html#contact">Contact</a>
+      <a class="nav-cta" href="https://github.com/johnprajesh" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main class="section-wrap projects-page">
+    <div class="section-label">ARCHIVE / ALL WORK</div>
+    <div class="section-heading-row">
+      <h2>All <span class="muted">projects.</span></h2>
+      <p class="section-intro">Every experiment, tool, and build in one place. Every link opens in a new tab.</p>
+    </div>
+
+    <div class="projects-toolbar">
+      <input type="search" id="project-search" class="project-search" placeholder="Search projects or tags..." aria-label="Search projects">
+      <div class="filter-pills" id="category-filters"></div>
+    </div>
+
+    <div class="projects-count" id="projects-count"></div>
+    <div class="all-projects-grid" id="all-projects-grid"></div>
+  </main>
+
+  <footer class="site-footer">
+    <span>© <span id="year"></span> John Rajesh</span>
+    <span>Designed & built with curiosity.</span>
+  </footer>
+</body>
+</html>
