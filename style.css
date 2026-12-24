@@ -87,3 +87,25 @@ body{background:var(--bg);color:var(--text)}
 .contact-bottom a:hover{color:#a9573e}
 .site-footer{color:#8b7e72}
 @media(max-width:760px){.nav{background:#fffaf4;border-bottom-color:var(--line)}.menu-toggle span{background:#51463c}}
+/* Projects Archive Page */
+.nav-active{color:#a9573e}
+.projects-page{padding-top:65px;padding-bottom:80px;min-height:calc(100vh - 160px)}
+.projects-toolbar{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px;margin-bottom:18px}
+.project-search{flex:1;min-width:220px;max-width:340px;padding:11px 14px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--text);font-family:var(--font);font-size:12px;outline:none;transition:.2s}
+.project-search:focus{border-color:rgba(196,111,79,.5);box-shadow:0 0 0 3px rgba(196,111,79,.12)}
+.project-search::placeholder{color:var(--muted)}
+.filter-pills{display:flex;flex-wrap:wrap;gap:8px}
+.filter-pill{padding:7px 13px;border-radius:6px;border:1px solid var(--line);background:var(--panel);color:var(--muted);font-family:var(--mono);font-size:10px;cursor:pointer;transition:.2s}
+.filter-pill:hover{border-color:rgba(196,111,79,.38);color:var(--text)}
+.filter-pill.active{background:#b96649;border-color:#b96649;color:#fffaf5}
+.projects-count{font-family:var(--mono);font-size:9px;letter-spacing:1.1px;color:var(--muted);margin-bottom:18px}
+.all-projects-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:17px}
+.project-list-card .project-info{display:flex;flex-direction:column;height:100%}
+.project-card-top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.project-date{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.project-list-card .project-info p{flex:1;min-height:48px}
+.project-links{display:flex;gap:14px;align-items:center}
+.project-link-live{color:#b87536!important}
+.project-link-repo{color:#a9573e!important}
+.empty-state{grid-column:1/-1;padding:42px 24px;text-align:center;background:var(--panel);border:1px dashed var(--line);border-radius:10px;color:var(--muted);font-size:13px}
+@media(max-width:760px){.all-projects-grid{grid-template-columns:1fr}.projects-toolbar{flex-direction:column;align-items:stretch}.project-search{max-width:none}}
